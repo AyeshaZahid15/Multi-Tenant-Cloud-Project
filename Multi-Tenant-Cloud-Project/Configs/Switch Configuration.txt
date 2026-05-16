@@ -1,0 +1,14 @@
+Switch Configuration
+Project: Multi-Tenant Cloud
+
+Purpose:
+This switch will provide VLAN isolation for Customer A, Customer B, and Customer C.
+
+Planned Features:
+- VLAN 10 for Customer A
+- VLAN 20 for Customer B
+- VLAN 30 for Customer C
+- Trunk connection with provider router
+
+Status:
+Week 2 configurations will be implemented.

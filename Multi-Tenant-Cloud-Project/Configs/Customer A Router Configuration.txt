@@ -1,0 +1,12 @@
+Customer A Router Configuration
+Project: Multi-Tenant Cloud
+
+Purpose:
+This router will connect Customer A devices to the provider network.
+
+Network Information:
+- VLAN: 10
+- Internal Network: 10.0.0.0/24
+
+Status:
+Week 2 configurations will be implemented.

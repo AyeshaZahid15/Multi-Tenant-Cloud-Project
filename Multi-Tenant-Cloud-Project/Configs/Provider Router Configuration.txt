@@ -1,0 +1,14 @@
+Provider Router Configuration
+Project: Multi-Tenant Cloud
+
+Purpose:
+This router will act as the provider edge router for all customers.
+
+Planned Features:
+- VLAN connectivity
+- Internet simulation
+- Customer isolation
+- Routing between provider networks
+
+Status:
+Week 2 configurations will be implemented.
